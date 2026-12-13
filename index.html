@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Practical Activity 1</title>
+
+    <style>
+
+        body{
+            background-image: url('https://i.pinimg.com/736x/de/a9/73/dea97380b9a49d9dff8425158979776d.jpg');
+            background-repeat: no-repeat;
+            background-size: cover;
+            margin-top: 60px;
+            margin-left: 60px;
+            margin-right: 60px;
+            align-items: center;
+            font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+            
+        }
+
+        #footer{
+        position: fixed;
+        bottom: 0;
+        left: 0;
+        height: 25px;
+        width: 100%;
+        text-align: center;
+        background-color: rgba(88, 77, 61, 0.728);
+        color: white;
+        }
+
+    </style>
+
+</head>
+<body>
+
+    <div class="container" style="background-color: #7e97eb93; margin: 100px; width: 550px; border-radius: 15px;">
+
+        <h1 style="padding-top: 20px; margin-left: 25px; color: rgb(255, 255, 255);text-align: center;"><b>Welcome!</b></h1>
+
+        <h2 style="text-align: left; margin-left: 30px; margin-top: 30px; color: rgb(236, 236, 236);">This is the official canteen calculator! </h2>
+
+        <div class="container" style="background-color: #f0f0f093; width: 450px; margin-left: 30px; margin-top: 15px; border-radius: 10px;">
+
+            <h5 style="text-align: left; color: rgb(255, 255, 255); margin-left: 15px;"><i>Kindly input the price and amount you wish to calculate.</i></h5>
+
+            <div class="row" style="align-items: center; margin: 10px;">
+
+                <input type="number" id="price" placeholder="Price...">
+
+                <input type="number" id="quantity" placeholder="Quantity...">
+                
+            </div>
+
+            <div class="row" id="buttons" style="align-items: center; margin-top: 5px;">
+                 <button type="button" py-click="compute" style="background-color: rgb(77, 96, 175); color: white; text-align: center; border-radius: 5px; border: inset; margin-left: 10px;">Calculate! ⌯⌲</button>
+
+
+                <button type="reset" style="color: rgb(132, 129, 129); font-size: small; background-color: #ffffff; width: 90px; margin-left: 5px;" onclick="window.location.reload()">Clear</button>
+
+            </div>
+
+            <br>
+
+        </div>
+
+        <br>
+
+        <div id="compute" style="color:#322f2c; font-size: 16px; text-align: center; margin-bottom: 15px;"> 
+
+            <p style="color: rgb(213, 210, 210); font-size: medium; text-align: center;">Your order summary will appear here.</p>
+                
+            <py-script src="main.py"></py-script>
+            
+        </div>
+
+    </div>
+
+    <br>
+
+    
+    
+</body>
+</html>
